@@ -1,0 +1,13 @@
+{
+  "purpose": "Fixed-setting paired uniform masked architecture ablation; exploratory conditional diagnostic, not independently tuned comparison",
+  "folds": "7 original outer LOCO; archive-selected uniform lambda/gamma fixed per fold; no new hyperparameter selection",
+  "constant_penalty": "lambda*K with legacy constant fit (mean interval weights); exact restricted equivalent to original sum-of-intervals ridge; temporal penalty zero",
+  "horizons": [
+    1,
+    3,
+    5
+  ],
+  "evaluation": "same Phase 6 IPCW and five-year C-index functions; equal cohort and horizon means; patient-count weighted complementary",
+  "primary_contrast": "constant minus varying Brier; positive favors varying",
+  "preservation": "no CTRAS refit or modifications to prior archives"
+}

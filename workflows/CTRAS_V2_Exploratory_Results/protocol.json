@@ -1,0 +1,29 @@
+{
+  "status": "post-lock exploratory fixed-setting extension; not independent or confirmatory",
+  "cohort_sha256": "3ff7e807c518655f3ed87d6bef03ccc6e7c2361d53f788db5c350935b9cd2f2b",
+  "input_archives": {
+    "Task2_Phase2_Survival_Baseline_Results.zip": "7b1fb2f3085760047738176223ebd714ceb847f64618f0a59a9b6129c0a12be1",
+    "Task2_Phase6_CTRAS_S_Results.zip": "d6b808c3389351e162f92220dbbcbaff7aabcd1582981a581ae801d25e87f34a",
+    "Task2_Final_Verification_Results.zip": "0f2568858c5c1a39e1d8b47d875e2fa53f945d886d1fa33eb9d25ff12aa442b9",
+    "Task2_RSF_Completion_Results.zip": "135ce05577f29a9735f54123b05ea69b89dc3b756605915dbf75ea8787c82420"
+  },
+  "design": "7 outer LOCO; archived smooth-selected lambda and gamma matched across models; archived source-only reliability summaries, no new tuning",
+  "signed_reliability": "(1+q*(mu-sd)/(abs(mu)+sd+s))/2 for supported scores; 0.5 if unsupported",
+  "anchor": "(1+4*(1-R))/3; changing overall penalty strength is part of this diagnostic, not isolated from global shrinkage",
+  "masks": "same molecular block Bernoulli removal masks across models; 0/100% once, 25/50/75% 10 seeds per cohort; natural missingness retained; rates are expected removal rates",
+  "metric": "mean of horizon-specific IPCW Brier/AUC, equal cohorts; fixed-prediction paired cohort resampling 20000 draws, seed 20261208; only 7 cohorts; no model refitting or patient bootstrap in this extension",
+  "no_external_refit": true,
+  "comparators_not_retested_under_masks": [
+    "XGBoost Cox",
+    "Elastic Net Cox",
+    "Random Survival Forest",
+    "Multi-study ensemble"
+  ],
+  "versions": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  }
+}

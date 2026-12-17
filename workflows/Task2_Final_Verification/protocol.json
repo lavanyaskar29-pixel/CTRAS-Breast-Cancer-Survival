@@ -1,0 +1,4 @@
+{
+  "architecture": "Fixed-setting, common centered encoder, natural availability, no artificial masking, constant coefficients, same L2 penalty 3 times archive uniform lambda, same five-year truncation and evaluation; no tuning",
+  "parity": "PHReg Breslow -loglike/n plus identical elastic net; zero-start library fit; thresholds coefficient and survival 1e-4, objective 1e-8, KKT 1e-5, archived prediction 1e-5"
+}

@@ -1,0 +1,14 @@
+# Focused novelty scan — 8 December 2026
+
+This is a targeted web search, not a systematic review or priority determination. Search concepts: adaptive Cox lasso; adaptive group ridge; parameter-specific survival regularization; multi-study survival prediction; cross-study validation; missing modality dropout; feature importance weighted penalties; cross-cohort ablation. The full literature novelty claim remains provisional.
+
+| Prior work | Established concept | CTRAS distinction to investigate |
+|---|---|---|
+| Zou (2006), [Adaptive Lasso](https://doi.org/10.1198/016214506000000735); Zhang & Lu (2007), [Adaptive Lasso for Cox's proportional hazards model](https://doi.org/10.1093/biomet/asm037) | Coefficient-dependent L1 penalties | CTRAS uses held-cohort ablation utility, feature-time-specific L2 shrinkage rather than coefficient-magnitude-based selection. |
+| van de Wiel et al., [Adaptive group-regularized ridge regression](https://doi.org/10.1002/sim.6732) | Co-data-driven group penalties | CTRAS weights are derived from internal out-of-cohort predictive loss and evidence coverage. |
+| Bender et al. (2018), [A generalized additive model approach to time-to-event analysis](https://www.statmod.org/smij/Vol18/Iss3-4/Bender/Abstract.html); [Regularized parametric survival modeling](https://doi.org/10.1002/bimj.202200319) | Piecewise exponential and flexible survival models; time-varying effects, parameter-specific penalties | Neither hazard modeling nor weighted shrinkage alone establishes novelty. |
+| [Integration of survival data from multiple studies](https://academic.oup.com/biometrics/article/78/4/1365/7460089) | Hierarchical shrinkage of study-specific parameters | CTRAS pools a shared survival model with penalties based on held-cohort loss rather than study-specific coefficient shrinkage. |
+| Bernau et al. (2014), [Cross-study validation](https://academic.oup.com/bioinformatics/article/30/12/i105/388164) | Cross-study validation in breast cancer survival | LOCO alone is not novel. CTRAS uses cross-fitting to construct regularization weights within training sets. |
+| Neverova et al. (2016), [ModDrop](https://doi.org/10.1109/TPAMI.2015.2461544); [Handling missing modalities in multimodal survival prediction for NSCLC](https://www.nature.com/articles/s41746-026-02783-3) | Training with missing modalities and missing-aware survival prediction | CTRAS combines structured clinical/molecular feature-block masking with cross-cohort loss-derived, interval-specific shrinkage. |
+
+Candidate contribution: a particular coverage-adjusted mapping of cross-fitted feature-block ablation losses to normalized feature-by-time penalty weights in a structured-mask piecewise exponential survival model. Not a claim that adaptive penalties, masking, temporal smoothing or LOCO are new. No proof of first-in-literature, clinical improvement or external superiority. Closest related methods have not all been experimentally compared.

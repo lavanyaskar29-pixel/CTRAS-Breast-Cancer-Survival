@@ -1,0 +1,14 @@
+{
+  "version":"WP4 execution protocol 1; locked before fitting/scoring in this run; not public preregistration",
+  "scope":"conditional reduced-input cross-definition transportability sensitivity, not exact endpoint or clinical validation; source time origin/provenance unresolved; use documented Rotterdam rtime/recur, not composite death endpoint",
+  "source":"Phase2 frozen 2330 records; reconstruct the seven Phase6 outer models using exactly their archived selected lambda/gamma, original core and rho=4; equal average of seven survival vectors on Rotterdam; no new selection; reconstruct natural OOF predictions as checks",
+  "methods":["uniform","hard","mean_matched","mean","smooth","reference4"],
+  "reference":"4-input categorical-size uniform piecewise exponential; seven source-only folds and archived uniform lambda/gamma; same encoder and masking function with no molecular features; no additional tuning",
+  "mapping":"Age at surgery approximates age at diagnosis; meno 0->Pre,1->Post; nodes positive count; <=20, >20 to 50, >50 mm; frozen numeric size represented by within-category training-fold empirical arithmetic mean; alternative 25th and 75th percentiles and size masked; reference uses category directly. No outcomes used for mapping. 13 other blocks absent. Not exact numeric measurement; not guaranteed transportable conditional size distribution.",
+  "primary":"5-year cumulative/dynamic IPCW AUC for all frozen methods and reference, descriptive; planned smooth vs uniform paired AUC contrast; mean 1/3/5 AUC, horizon Brier, mean Brier and truncated Harrell C secondary; no target recalibration or selection",
+  "time":"source months/12 unchanged; Rotterdam rtime days /365.25; sensitivity days/364.8 inferred 30.4*12 convention; no extension of recurrence follow-up to death",
+  "sensitivity":"source natural versus all molecular masked versus four exact inputs versus four proxy inputs vs four categorical reference; all and complete-four subsets; Rotterdam proxy quartiles, size masked, exclusion of 43 documented follow-up gaps (selection sensitivity), 364.8-day convention",
+  "calibration":"IPCW weighted logistic intercept with slope fixed 1; joint intercept/slope separately; five quantile groups, support screen >=20 observed cases and controls and G>=0.20 for horizon-specific slope/curve; bins require >=5 observed events and controls; plots descriptive not recalibration",
+  "uncertainty":"1000 paired target-patient bootstrap draws, re-estimate censoring KM, conditional on frozen predictions; 5-year AUC and mean Brier intervals for primary mapped predictions; paired smooth vs uniform and reference; no inference about other target populations; no model refit",
+  "excluded":"GBCS; target-outcome recalibration; tuning; clinical deployment claims"
+}

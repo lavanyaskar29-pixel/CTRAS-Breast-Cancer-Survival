@@ -1,0 +1,13 @@
+# Recorded RSF addendum environment: Python 3.12.13.
+numpy==2.0.2
+pandas==2.2.2
+scipy==1.16.3
+scikit-learn==1.9.1
+scikit-survival==0.28.0
+# Other stage dependencies, unpinned; verify against original environment where necessary.
+joblib
+threadpoolctl
+matplotlib
+statsmodels
+xgboost
+jupyter

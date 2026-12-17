@@ -1,0 +1,47 @@
+{
+  "status": "prospective post-selection external transportability extension; target outcomes not accessed",
+  "source": "frozen METABRIC 2330, 944 recorded relapses, 7 cohort groups",
+  "candidate": "CTRAS-M one-view matched masking, rho=4, three seeds 42,43,44; report mean per-seed metrics (not ensemble predictions)",
+  "reference_models": [
+    "uniform one-view",
+    "smooth one-view",
+    "matched masking XGBoost Cox, Elastic Net Cox and RSF pending source fit",
+    "source-only four-feature reference pending fit"
+  ],
+  "source_parameters": {
+    "lambda": 0.01,
+    "gamma": 0.01,
+    "rule": "most frequent archived outer-fold smooth/matched pair (4/7), fixed before target outcomes"
+  },
+  "target": "German Breast Cancer Study condSURV gbcsCS, not a second independent dataset from GBSG2; prior feasibility inspection, no confirmed prior scoring on this version",
+  "mapping_candidate": {
+    "age": "Age at Diagnosis",
+    "size": "Tumor Size",
+    "grade": "Neoplasm Histologic Grade",
+    "nodes": "Lymph nodes examined positive"
+  },
+  "mapping_rule": "only four prespecified direct candidate inputs, verify units/coding before scoring; mask all others, no receptor threshold mapping or target imputation fitting",
+  "endpoint": "rectime days, censrec recurrence=1; death without recurrence censored, audit rectime vs survtime before scoring; compare net recorded-relapse estimand conditionally on endpoint and origin compatibility",
+  "metrics": "primary equal mean IPCW Brier at 1,3,5 years if all supported; paired target-patient bootstrap 2000 draws conditional on frozen predictions, secondary horizon AUC, C-index, calibration; do not select by target scores",
+  "support_gate": "at least 20 events and controls and censoring survival >=0.20 at each horizon, report unsupported, no changing primary horizon based on target performance",
+  "limitation": "single external clinical-only dataset cannot validate full 17 predictor model or compare molecular missingness levels; cohort overlap not verified at individual level, source time origin unconfirmed; no target tuning, no general superiority claims",
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "xgboost": "3.1.3",
+    "joblib": "1.5.3"
+  },
+  "sha256": {
+    "frozen_ctras_models.joblib": "89a99f6ce6408c5eb778d53aa17d5b272f1910e2cfe2865b3452f3aa13e10a67",
+    "frozen_cohort.csv": "3ff7e807c518655f3ed87d6bef03ccc6e7c2361d53f788db5c350935b9cd2f2b",
+    "source_fit_audit.csv": "a7c7af0c9d6f2e24a09d08cdb4f34dd967e73c0912157bbfe2845baca6431ae6",
+    "model_core.py": "25c2633d5053650c4a0587b4f5c8ed76ee2ada2785517e3b90bc5565691044a6",
+    "full_source_reliability.csv": "205d472b046720aa14222e61803f427e954ffa772af021e95ad1f856893c50bd",
+    "feature_manifest.csv": "63f72cd44cc50c01bc35db1ca30c10461db88d0bf05637b9a6fe3bde90fdc31d",
+    "freeze_source.py": "a7f21f196ce3ed72b8a554676d23081750dab071efdf53e3ef013013c4c5769d",
+    "full_source_pilot_evidence.csv": "4705d7d4c4652fb43be202c8e551cfa21400004e639d1474eb73df8884ed82d9"
+  }
+}

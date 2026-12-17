@@ -1,0 +1,53 @@
+{
+  "status": "exploratory delayed comparator; frozen CTRAS unchanged",
+  "grid": [
+    [
+      5,
+      "sqrt"
+    ],
+    [
+      5,
+      0.5
+    ],
+    [
+      10,
+      "sqrt"
+    ],
+    [
+      10,
+      0.5
+    ],
+    [
+      20,
+      "sqrt"
+    ],
+    [
+      20,
+      0.5
+    ]
+  ],
+  "n_estimators": 300,
+  "random_state": 42,
+  "n_jobs": 1,
+  "outer": "7 LOCO",
+  "inner": "6 LOCO per outer fold; equal cohort mean IPCW Brier across 1,3,5 years",
+  "tie_break": "lexicographic JSON parameter string as in archived WP1b groupby idxmin",
+  "preprocessing": "WP1b Prep, training only; 17 missing flags",
+  "endpoint": "net recorded relapse, fit truncated at 5 years; original follow-up for IPCW",
+  "primary": "CTRAS-S minus Uniform unchanged",
+  "secondary": "Holm across seven CTRAS-S minus remaining models including RSF; conditional exploratory p-values",
+  "bootstrap": "same WP2 seeds and counts",
+  "inputs": {
+    "Task2_Phase2_Survival_Baseline_Results.zip": "7b1fb2f3085760047738176223ebd714ceb847f64618f0a59a9b6129c0a12be1",
+    "Task2_Phase6_CTRAS_S_Results.zip": "d6b808c3389351e162f92220dbbcbaff7aabcd1582981a581ae801d25e87f34a",
+    "Task2_WP1b_Stronger_Baseline_Results.zip": "9a4abead3499fdb5456f42096ad98dc9016ea50aaebd22b8cd89a7c69095052e"
+  },
+  "versions": {
+    "python": "3.12.13",
+    "numpy": "2.0.2",
+    "pandas": "2.2.2",
+    "scipy": "1.16.3",
+    "sklearn": "1.9.1",
+    "sksurv": "0.28.0"
+  }
+}
