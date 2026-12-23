@@ -1,2 +1,0 @@
-cohort,lambda_,l1_ratio,statsmodels,custom_kkt,reference_kkt,loglik_diff,gradient_diff,max_beta_diff,objective_diff,max_survival_diff,max_archive_diff,pass
-1,0.1,0.1,0.14.6,2.945928231617295e-07,4.151880228508986e-12,6.661338147750939e-16,5.898059818321144e-16,2.1973132540847873e-06,1.0365042157900461e-12,1.7579072730256051e-06,1.1102230246251565e-16,True

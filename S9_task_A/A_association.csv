@@ -1,8 +1,0 @@
-feature1,feature2,n,NMI
-Age at Diagnosis,Inferred Menopausal State,1935,0.4419148814770587
-Tumor Size,Tumor Stage,1722,0.1878158217911315
-Lymph nodes examined positive,Tumor Stage,1597,0.1797931800976593
-ER Status,PR Status,1935,0.2752288196703524
-HER2 Status,HER2 status measured by SNP6,1935,0.38300590400844137
-Pam50 + Claudin-low subtype,3-Gene classifier subtype,1726,0.38450905839653077
-Pam50 + Claudin-low subtype,Integrative Cluster,1935,0.2381588795108152
