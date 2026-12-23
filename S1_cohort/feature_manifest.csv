@@ -1,0 +1,18 @@
+feature,group,missing
+Age at Diagnosis,clinical,0
+Inferred Menopausal State,clinical,395
+Primary Tumor Laterality,clinical,499
+Tumor Size,clinical,28
+Neoplasm Histologic Grade,clinical,86
+Tumor Stage,clinical,602
+Lymph nodes examined positive,clinical,144
+Tumor Other Histologic Subtype,clinical,85
+Cellularity,clinical,455
+ER Status,clinical,29
+PR Status,clinical,395
+HER2 Status,clinical,395
+Pam50 + Claudin-low subtype,molecular,395
+Mutation Count,molecular,126
+Integrative Cluster,molecular,395
+3-Gene classifier subtype,molecular,604
+HER2 status measured by SNP6,molecular,395
